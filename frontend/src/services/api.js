@@ -4,5 +4,5 @@ const API = axios.create({
   baseURL: "http://localhost:5000/api",
 });
 
-export const uploadPDF = (formData) =>
-  API.post("/analyze", formData);
+export const uploadPDF = (formData, config) =>
+  API.post("/analyze", formData, config);
